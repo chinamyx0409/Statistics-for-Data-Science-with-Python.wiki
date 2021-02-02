@@ -9,6 +9,20 @@ Index:
 4. Hypothesis Testing
 5. Regressional Analysis
 
+Scientific Computing Libraries in Python:
+1. Pandas - Data structures and tools, 2D table consists of column and table, called data frame, uses indexing.
+2. Numpy - Array & Matrices
+3. SciPy - Data visualization and scientific functions
+
+Visualization Libraries in python:
+1. Matplotlib
+2. Seaborn
+
+Algorithm Librarise in Python:
+1. Sickit-Learn - Machine learning: regression, classification
+2. Statsmodels - Explore data
+
+
 Not all Data are created equally. First, decide the type of variables. Depending on what type of variables, you can decide what kind of analytics can be performed with it.
 
 Types of Data:
