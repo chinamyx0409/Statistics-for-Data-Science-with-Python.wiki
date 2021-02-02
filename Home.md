@@ -1,4 +1,14 @@
 Welcome to the Statistics-for-Data-Science-with-Python wiki!
+
+
+Index:
+1. Introduction and Descriptive Statistics
+2. Data Visualization
+3. Introduction to Probability Distribution -> I LOVE PROBABILITY 
+(Do check Khan academy's entire series on probability, LOVE LOVE) https://www.google.com/search?q=khan+academy+on+probability%27&rlz=1C1CHZN_enSG918SG918&oq=khan+academy+on+probability%27&aqs=chrome..69i57j0i22i30l2j0i22i30i395l5.6090j1j7&sourceid=chrome&ie=UTF-8
+4. Hypothesis Testing
+5. Regressional Analysis
+
 Not all Data are created equally. First, decide the type of variables. Depending on what type of variables, you can decide what kind of analytics can be performed with it.
 
 Types of Data:
