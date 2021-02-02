@@ -9,7 +9,7 @@ e.g unemployment rate
 3. Compared to the cross-sectional data, We can have a panel across a sectional panel, e.g Asking the same group of individuals the same type of questions repeatedly over a period of time, once every year over a period of time.
 
 B. Time-Series Data data collected over time
-ooking at the typical phenomenon, and measure every month and display data or analyze the data, which is repeated measurements one the same phenomenon over time, so you may have monthly data going back to a period of time; eg 100 years of decade.
+Looking at the typical phenomenon, and measure every month and display data or analyze the data, which is repeated measurements one the same phenomenon over time, so you may have monthly data going back to a period of time; eg 100 years of decade.
 
 
 The categories above can be Univariate, multivariate.
