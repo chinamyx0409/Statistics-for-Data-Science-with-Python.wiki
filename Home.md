@@ -10,7 +10,8 @@ Index:
 5. Regressional Analysis
 
 
-Chapter: Python Data Analysis Libray: 3 main groups,
+Chapter: Python Packages for Data Analysis
+3 main groups,
 A. Scientific Computing Libraries in Python:
 Packages:
 1. Pandas - Data structures and tools. A 2D table consisting of column and labels called data frame. Provide easy indexing function
