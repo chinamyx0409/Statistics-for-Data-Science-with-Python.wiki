@@ -10,7 +10,11 @@ Index:
 5. Regressional Analysis
 
 
-Chapter: Python Packages for Data Analysis
+
+
+Chapter: 1 Introduction and Descriptive Statistics
+
+Topic#1.1: Python Packages for Data Analysis
 3 main groups,
 A. Scientific Computing Libraries in Python:
 Packages:
@@ -28,7 +32,7 @@ Packages
 1. Sickit-Learn - Machine learning: Contain tools for statistical modeling including regression, classification, clustering and etc. Built on Numpy, Matplotlibe, and Scipy
 2. Statsmodels - Allows users to explore data, estimate stats model, and perform stats test.
 
-Chapter: Statistics
+Topic#1.2: Statistics
 Not all Data are created equally. First, decide the type of variables. Depending on what type of variables, you can decide what kind of analytics can be performed with it.
 
 Types of Data:
